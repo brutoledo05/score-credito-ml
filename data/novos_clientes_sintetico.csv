@@ -1,0 +1,6 @@
+mes,idade,profissao,salario_anual,num_contas,num_cartoes,juros_emprestimo,num_emprestimos,dias_atraso,num_pagamentos_atrasados,num_verificacoes_credito,mix_credito,divida_total,taxa_uso_credito,idade_historico_credito,investimento_mensal,comportamento_pagamento,saldo_final_mes,emprestimo_carro,emprestimo_casa,emprestimo_pessoal,emprestimo_credito,emprestimo_estudantil
+4,34,escritor,22397.9,3,7,20,5,25,20,8,Normal,1150.74,21.055761450881242,314,44.09,alto_gasto_pagamento_medio,405.579797,0,0,0,0,0
+5,38,professor,55401.69,3,7,26,4,26,16,9,Normal,922.15,34.70352235881727,100,67.73,alto_gasto_pagamento_baixos,150.506743,0,1,1,0,0
+8,41,desenvolvedor,56528.93,2,6,11,8,26,8,0,Ruim,600.04,27.799639563040813,150,49.74,baixo_gasto_pagamento_medio,207.838771,0,1,0,0,0
+5,36,jornalista,79962.16,5,6,9,5,15,13,2,Normal,343.35,29.09019145261124,94,93.77,baixo_gasto_pagamento_alto,688.308565,0,1,0,0,0
+3,33,mecanico,18169.73,0,6,1,1,10,7,1,Bom,277.26,33.629687536344285,188,71.12,baixo_gasto_pagamento_baixo,210.524061,0,0,0,0,1
