@@ -48,8 +48,8 @@ Projeto de estudo em Python que constrói e avalia modelos de classificação pa
 ## Como rodar
 
 ```bash
-git clone https://github.com/brutoledo05/NOME-DO-REPOSITORIO.git
-cd NOME-DO-REPOSITORIO
+git clone https://github.com/brutoledo05/score-credito-ml.git
+cd score-credito-ml
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
